@@ -71,7 +71,7 @@ AudioNode.prototype.connect = function (to, ...rest) {
 </script>
 <script src="game-ff9a6dd128.js"></script>
 <script>
-const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": false, "executable": "game-ff9a6dd128", "experimentalVK": true, "fileSizes": {"game-33927f80dc.pck": 16956912, "game-ff9a6dd128.wasm": 32012415}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4, "mainPack": "game-33927f80dc.pck"};
+const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": false, "executable": "game-ff9a6dd128", "experimentalVK": true, "fileSizes": {"game-b70e306afc.pck": 18274560, "game-ff9a6dd128.wasm": 32012415}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4, "mainPack": "game-b70e306afc.pck"};
 const GODOT_THREADS_ENABLED = false;
 // 주소 끝에 #upright를 붙이면 세워 든 채로도 한다(돌릴 수 없는 사람과 시험용)
 if (location.hash === '#upright') document.getElementById('turn').remove();
@@ -83,7 +83,7 @@ document.addEventListener('touchmove', (event) => event.preventDefault(), { pass
 const settle = () => setTimeout(() => window.scrollTo(0, 0), 60);
 addEventListener('resize', settle); addEventListener('orientationchange', settle);
 // 홈 화면에 추가한 앱은 켜 둔 채로 남는다. 켤 때와 돌아올 때 새 판이 있는지 보고, 있으면 단추를 띄운다. 싸움을 끊지 않게 저절로 바꾸지는 않는다
-const MADE = '12월 25일 15:00판'; // production/publish_web.sh가 올린 때를 적는다
+const MADE = '12월 25일 15:28판'; // production/publish_web.sh가 올린 때를 적는다
 document.getElementById('made').textContent = MADE;
 const fresh = document.getElementById('fresh'), mine = GODOT_CONFIG.mainPack || '';
 async function look() {
